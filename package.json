@@ -1,0 +1,1 @@
+{"name":"ustclife","private":true,"type":"module","scripts":{"start":"node live.js","build":"node build.mjs"},"dependencies":{"express":"^5.1.0","js-sha256":"^1.1.0","qrcode":"^1.5.4","socket.io":"^4.8.1","three":"^0.180.0"},"devDependencies":{"esbuild":"0.28.2","socket.io-client":"^4.8.1"}}
